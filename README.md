@@ -21,6 +21,11 @@ Kuratierte, quellenbelegte Sport-Datensätze im CSV-Format von [moersbergersport
 
 ---
 
+## Spiegel & Zitierbare Archive
+
+- **Zenodo (DOI):** [https://doi.org/10.5281/zenodo.25334971](https://doi.org/10.5281/zenodo.25334971) (`https://zenodo.org/records/25334971`)
+- **Kaggle Dataset:** [https://www.kaggle.com/datasets/moersbergerit/moersbergersport-open-sports-datasets-122026](https://www.kaggle.com/datasets/moersbergerit/moersbergersport-open-sports-datasets-122026)
+
 ## Kostenlose Embed-Widgets für Vereine & Blogs
 
 Alle zugehörigen Rechner lassen sich werbe- und trackingfrei per `<iframe>` auf Vereins-, Club- und Blogseiten einbinden:
