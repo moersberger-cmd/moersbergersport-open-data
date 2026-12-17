@@ -25,6 +25,7 @@ Kuratierte, quellenbelegte Sport-Datensätze im CSV-Format von [moersbergersport
 
 - **Zenodo (DOI):** [https://doi.org/10.5281/zenodo.25334971](https://doi.org/10.5281/zenodo.25334971) (`https://zenodo.org/records/25334971`)
 - **Kaggle Dataset:** [https://www.kaggle.com/datasets/moersbergerit/moersbergersport-open-sports-datasets-122026](https://www.kaggle.com/datasets/moersbergerit/moersbergersport-open-sports-datasets-122026)
+- **Hugging Face Dataset:** [https://huggingface.co/datasets/moersbergerit/moersbergersport-open-data](https://huggingface.co/datasets/moersbergerit/moersbergersport-open-data)
 
 ## Kostenlose Embed-Widgets für Vereine & Blogs
 
