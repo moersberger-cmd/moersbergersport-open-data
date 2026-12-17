@@ -1,0 +1,13 @@
+﻿system;wertung;geschlecht;ausruestung;disziplin;zaehler;A;B;C;D;E;F;bw_min_kg;bw_max_kg;quelle
+IPF_GL_2020;Männer Classic Powerlifting (KDK Raw);M;classic;kdk;100;1199.72839;1025.18162;0.00921;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Männer Equipped Powerlifting (KDK Eq.);M;equipped;kdk;100;1236.25115;1449.21864;0.01644;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Männer Classic Bench Press (Bank Raw);M;classic;bank;100;320.98041;281.40258;0.01008;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Männer Equipped Bench Press (Bank Eq.);M;equipped;bank;100;381.22073;733.79378;0.02398;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Frauen Classic Powerlifting (KDK Raw);W;classic;kdk;100;610.32796;1045.59282;0.03048;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Frauen Equipped Powerlifting (KDK Eq.);W;equipped;kdk;100;758.63878;949.31382;0.02435;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Frauen Classic Bench Press (Bank Raw);W;classic;bank;100;142.40398;442.52671;0.04724;;;;40;;IPF GL Formula (01.05.2020)
+IPF_GL_2020;Frauen Equipped Bench Press (Bank Eq.);W;equipped;bank;100;221.82209;357.00377;0.02937;;;;40;;IPF GL Formula (01.05.2020)
+DOTS_2019;Männer Powerlifting (DOTS);M;alle;kdk;500;-0.000001093;0.0007391293;-0.1918759221;24.0900756;-307.75076;;40;210;DOTS (Tim Konertz / BVDK, 2019)
+DOTS_2019;Frauen Powerlifting (DOTS);W;alle;kdk;500;-0.0000010706;0.0005158568;-0.1126655495;13.6175032;-57.96288;;40;150;DOTS (Tim Konertz / BVDK, 2019)
+WILKS_2020;Männer Powerlifting (Wilks 2020);M;alle;kdk;600;47.46178854;8.472061379;0.07369410346;-0.001395833811;0.00000707665973070743;-1.20804336482315e-8;40;200;Wilks 2020 (Robert Wilks, 03/2020)
+WILKS_2020;Frauen Powerlifting (Wilks 2020);W;alle;kdk;600;-125.4255398;13.71219419;-0.03307250631;-0.001050400051;0.00000938773881462799;-2.3334613884954e-8;40;200;Wilks 2020 (Robert Wilks, 03/2020)

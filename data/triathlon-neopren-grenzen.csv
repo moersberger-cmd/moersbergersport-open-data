@@ -1,0 +1,9 @@
+﻿id;regelwerk;gruppe;distanz;kein_schwimmen_unter_c;pflicht_bis_c;verbot_ab_c;paragraph;quelle_url;abrufdatum;lizenz
+dtu-ak-u60-bis1500;DTU;Altersklassen bis AK 55–59;bis 1.500 m (Sprint, Olympisch);14;15.9;22;DTU-Sportordnung (SpO § 21);https://www.triathlondeutschland.de/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+dtu-ak-u60-ueber1500;DTU;Altersklassen bis AK 55–59;ab 1.501 m (Mittel-, Langdistanz);14;15.9;24.6;DTU-Sportordnung (SpO § 21);https://www.triathlondeutschland.de/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+dtu-ak-60plus-alle;DTU;Altersklassen ab AK 60–64;alle Distanzen (bis 1.500 m & länger);14;15.9;24.6;DTU-Sportordnung (SpO § 21);https://www.triathlondeutschland.de/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+wt-elite-bis1500;World Triathlon;Elite / U23 / Junioren / Jugend;bis 1.500 m;;15.9;20;World Triathlon Competition Rules 4.2;https://www.triathlon.org/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+wt-elite-ueber1500;World Triathlon;Elite / U23 / Junioren / Jugend;ab 1.501 m;;15.9;22;World Triathlon Competition Rules 4.2;https://www.triathlon.org/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+wt-ak-u60-bis1500;World Triathlon;Age-Group unter 60 Jahre;bis 1.500 m;;15.9;22;World Triathlon Competition Rules 4.2;https://www.triathlon.org/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+wt-ak-u60-ueber1500;World Triathlon;Age-Group unter 60 Jahre;ab 1.501 m;;15.9;24.6;World Triathlon Competition Rules 4.2;https://www.triathlon.org/;2026-12-09;CC BY 4.0 (moersbergersport.de)
+wt-ak-60plus-alle;World Triathlon;Age-Group ab 60 Jahre;alle Distanzen;;15.9;24.6;World Triathlon Competition Rules 4.2;https://www.triathlon.org/;2026-12-09;CC BY 4.0 (moersbergersport.de)
